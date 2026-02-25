@@ -1,0 +1,22 @@
+[
+    {
+        "employee":"John",
+        "salary":55000,
+        "country":"USA"
+    },
+    {
+        "employee":"Emma",
+        "salary":62000,
+        "country":"Canada"
+    },
+    {
+        "employee":"Lucas",
+        "salary":58000,
+        "country":"Germany"
+    },
+    {
+        "employee":"Sophia",
+        "salary":60000,
+        "country":"France"
+    }
+]

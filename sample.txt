@@ -1,0 +1,4 @@
+employee	salary	country
+John	55000.0	USA
+Emma	62000.0	Canada
+Lucas		Germany
